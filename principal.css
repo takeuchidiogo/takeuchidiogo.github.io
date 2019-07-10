@@ -1,0 +1,173 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 09/07/2019, 18:00:30
+    Author     : diogo
+*/
+html {
+    background: url("img/topo_fundo.png") repeat-x 0% 0%;
+    margin: 0px 0px 0px 0px;
+}
+
+body {
+    margin: 0px 0px 0px 0px;
+}
+
+#topo {
+    margin: auto;
+    width: 987px;
+    height: 144px;
+}
+
+#topo>#topo_logo {
+    margin: 34px 0px 0px 0px;
+    float: left;
+}
+
+#topo>#topo_menu {
+    margin: 97px 0px 0px 82px;
+    font: 12px tahoma;
+    color: #3c3b3c;
+    float: left;
+}
+
+#topo>#topo_direita {
+    margin: 52px 0px 0px 0px;
+    float: right;
+}
+
+#destaque {
+    margin: auto;
+    width: 987px;
+    height: 377px;
+    background: url("img/destaque.jpg") no-repeat 0% 0%;
+    overflow: auto; /* para evitar colapso de margens */
+}
+
+#destaque>#destaque_titulo {
+    margin: auto;
+    margin-top: 32px;
+    font: bold 25px Verdana;
+    color: #e9af00;
+    text-align: center;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 1);
+}
+
+#destaque>#destaque_conteudo {
+    margin: auto;
+    margin-top: 42px;
+    column-count: 2;
+    column-gap: 55px;
+    width: 809px;
+}
+
+#destaque>#destaque_conteudo>.destaque_conteudo_titulo {
+    font: bold 20px Verdana;
+    color: white;
+    line-height: 30px;
+}
+
+#destaque>#destaque_conteudo>.destaque_conteudo_texto {
+    font: 17px Verdana;
+    color: #7fd8ff;
+}
+
+#destaque>#destaque_rodape {
+    margin: auto;
+    margin-top: 21px;
+    font: bold 18px Verdana;
+    color: #e9af00;
+    text-align: center;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 1);
+}
+
+#servicos_vantagens {
+    margin: auto;
+    width: 987px;
+    height: 466px;
+    overflow: auto; /* para evitar colapso de margens */
+}
+
+#servicos_vantagens>#servicos_vantagens_titulo {
+    margin: auto;
+    margin-top: 32px;
+    font: bold 25px Verdana;
+    color: #006ba8;
+    text-align: center;
+}
+
+.servicos_vantagens_conteudo {
+    width: 233px;
+    float: left;
+    margin-top: 34px;
+    margin-left: 18px;
+}
+
+.servicos_vantagens_conteudo:nth-child(-n+2){
+    margin-left: 0px;
+}
+
+.servicos_vantagens_conteudo_icone {
+    width: 100%;
+    height: 110px;
+    background-color: #ebebeb;
+    text-align: center;
+}
+
+.servicos_vantagens_conteudo_icone>img {
+    margin-top:14px;
+}
+
+.servicos_vantagens_conteudo_titulo {
+    height: 34px;
+    text-align: center;
+    font: bold 18px Verdana;
+    color: #965f00;
+    background-color: #ebebeb;
+}
+
+.servicos_vantagens_conteudo_texto {
+    margin-top: 13px;
+    text-align: center;
+    font: bold 14px Verdana;
+    color: #005080;
+    line-height: 19px;
+    padding: 0px 5px 0px 5px;
+}
+
+#servicos_vantagens_saibamais {
+    width: 377px;
+    height: 34px;
+    border: solid 1px #965f00;
+    font: 11px Tahoma;
+    margin: auto;
+    margin-top: 328px;
+    text-align: center;
+    line-height: 34px;
+    color: #965f00;
+}
+
+#portfolio {
+    width: 987px;
+    height: 377px;
+    background-color: #003c5f;
+    margin: auto;
+    overflow: auto; /* para evitar colapso de margens */
+}
+
+#portfolio>#portfolio_titulo {
+    margin: auto;
+    margin-top: 32px;
+    font: bold 25px Verdana;
+    color: #e9af00;
+    text-align: center;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 1);
+}
+
+#portfolio>#portfolio_conteudo {
+    width: 761px;
+    height: 233px;
+}
