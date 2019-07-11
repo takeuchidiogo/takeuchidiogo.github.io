@@ -133,6 +133,10 @@ body {
     padding: 0px 5px 0px 5px;
 }
 
+.servicos_vantagens_conteudo_texto_destaque {
+    color: #965f00;
+}
+
 #servicos_vantagens_saibamais {
     width: 377px;
     height: 34px;
