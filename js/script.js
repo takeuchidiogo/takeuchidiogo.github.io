@@ -8,7 +8,7 @@ getNavegador = function(){
 };
 
 getResolucao = function() {
-    alert(screen.width + " x " + screen.height);
+    alert(window.innerWidth + " x " + window.innerHeight);
 };
 
 $(function() { //Inicializando JQuery
