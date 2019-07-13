@@ -55,7 +55,11 @@ body {
     margin: auto;
     margin-top: 42px;
     column-count: 2;
+    -webkit-column-count: 2; /* Chrome, Safari, Opera */
+    -moz-column-count: 2; /* Firefox */
     column-gap: 55px;
+    -webkit-column-gap: 55px; /* Chrome, Safari, Opera */
+    -moz-column-gap: 55px; /* Firefox */
     width: 809px;
 }
 
