@@ -3,8 +3,12 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-getNavegador = function (){
+getNavegador = function(){
    alert (window.navigator.userAgent);
+};
+
+getResolucao = function() {
+    alert(screen.width + " x " + screen.height);
 };
 
 $(function() { //Inicializando JQuery
