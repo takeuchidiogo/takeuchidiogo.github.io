@@ -4,6 +4,10 @@ getNavegador = function(){
 };
 
 getResolucao = function() {
+    alert(screen.width + " x " + screen.height);
+};
+
+getDimensoes = function() {
     alert(window.innerWidth + " x " + window.innerHeight);
 };
 // ==== /DEBUG ====
