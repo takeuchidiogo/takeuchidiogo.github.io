@@ -8,10 +8,11 @@
         <script type="text/javascript" src="js/script.js"></script>
     </head>
     <body>
+        <div id="global">
         <div id="topo">
             <img id="topo_logo" src="img/topo_logo.png">
             <!-- DEBUG -->
-            <div style="margin:auto;color:grey;font-size: 10px;float:left;">
+            <div style="margin:auto;color:grey;font-size: 10px;float:left;max-width: 50px;">
                 <br><a onclick="getNavegador()">NAV</a>
                 <br><br><a onclick="getDimensoes()">DIM</a>
                 <br><br><a onclick="getResolucao()">RES</a>
@@ -32,37 +33,39 @@
         </div>
         <div id="servicos_vantagens">
             <div id="servicos_vantagens_titulo">SERVIÇOS E VANTAGENS</div>
-            <div class="servicos_vantagens_conteudo">
-                <div class="servicos_vantagens_conteudo_icone"><img src="img/servicos_analise.png"></div>
-                <div class="servicos_vantagens_conteudo_titulo">Análise</div>
-                <div class="servicos_vantagens_conteudo_texto"><span class="servicos_vantagens_conteudo_texto_destaque">Comunicação CLARA e melhor compreensão</span> das NECESSIDADES e EXPECTATIVAS do cliente, <span class="servicos_vantagens_conteudo_texto_destaque">SEM ENROLAÇÃO!</span></div>
-            </div>
-            <div class="servicos_vantagens_conteudo">
-                <div class="servicos_vantagens_conteudo_icone"><img src="img/servicos_webdesign.png"></div>
-                <div class="servicos_vantagens_conteudo_titulo">Web Design</div>
-                <div class="servicos_vantagens_conteudo_texto">Baseado na análise feita, o visual é elaborado para ter <span class="servicos_vantagens_conteudo_texto_destaque">ATRATIVIDADE, ALTO DESEMPENHO e CLAREZA</span> nas informações.</div>
-            </div>
-            <div class="servicos_vantagens_conteudo">
-                <div class="servicos_vantagens_conteudo_icone"><img src="img/servicos_desenvolvimento.png"></div>
-                <div class="servicos_vantagens_conteudo_titulo">Desenvolvimento</div>
-                <div class="servicos_vantagens_conteudo_texto">Desenvolvimento <span class="servicos_vantagens_conteudo_texto_destaque">SEGURO e ORGANIZADO</span>, para um sistema RÁPIDO, de <span class="servicos_vantagens_conteudo_texto_destaque">FÁCIL utilização</span>, REDUZINDO CUSTOS com manutenção.</div>
-            </div>
-            <div class="servicos_vantagens_conteudo">
-                <div class="servicos_vantagens_conteudo_icone"><img src="img/servicos_manutencao.png"></div>
-                <div class="servicos_vantagens_conteudo_titulo">Manutenção</div>
-                <div class="servicos_vantagens_conteudo_texto">Serviços de manutenção e consultoria também são oferecidos, visando a <span class="servicos_vantagens_conteudo_texto_destaque">CONTINUIDADE</span> de acordo com novas necessidades.</div>
+            <div id="servicos_vantagens_conteudo">
+                <div class="servicos_vantagens_conteudo_item">
+                    <div class="servicos_vantagens_conteudo_item_icone"><img src="img/servicos_analise.png"></div>
+                    <div class="servicos_vantagens_conteudo_item_titulo">Análise</div>
+                    <div class="servicos_vantagens_conteudo_item_texto"><span class="servicos_vantagens_conteudo_item_texto_destaque">Comunicação CLARA e melhor compreensão</span> das NECESSIDADES e EXPECTATIVAS do cliente, <span class="servicos_vantagens_conteudo_item_texto_destaque">SEM ENROLAÇÃO!</span></div>
+                </div>
+                <div class="servicos_vantagens_conteudo_item">
+                    <div class="servicos_vantagens_conteudo_item_icone"><img src="img/servicos_webdesign.png"></div>
+                    <div class="servicos_vantagens_conteudo_item_titulo">Web Design</div>
+                    <div class="servicos_vantagens_conteudo_item_texto">Baseado na análise feita, o visual é elaborado para ter <span class="servicos_vantagens_conteudo_item_texto_destaque">ATRATIVIDADE, ALTO DESEMPENHO e CLAREZA</span> nas informações.</div>
+                </div>
+                <div class="servicos_vantagens_conteudo_item">
+                    <div class="servicos_vantagens_conteudo_item_icone"><img src="img/servicos_desenvolvimento.png"></div>
+                    <div class="servicos_vantagens_conteudo_item_titulo">Desenvolvimento</div>
+                    <div class="servicos_vantagens_conteudo_item_texto">Desenvolvimento <span class="servicos_vantagens_conteudo_item_texto_destaque">SEGURO e ORGANIZADO</span>, para um sistema RÁPIDO, de <span class="servicos_vantagens_conteudo_item_texto_destaque">FÁCIL utilização</span>, REDUZINDO CUSTOS com manutenção.</div>
+                </div>
+                <div class="servicos_vantagens_conteudo_item">
+                    <div class="servicos_vantagens_conteudo_item_icone"><img src="img/servicos_manutencao.png"></div>
+                    <div class="servicos_vantagens_conteudo_item_titulo">Manutenção</div>
+                    <div class="servicos_vantagens_conteudo_item_texto">Serviços de manutenção e consultoria também são oferecidos, visando a <span class="servicos_vantagens_conteudo_item_texto_destaque">CONTINUIDADE</span> de acordo com novas necessidades.</div>
+                </div>
             </div>
             <div id="servicos_vantagens_saibamais">SAIBA MAIS SOBRE OS SERVIÇOS E AS VANTAGENS DA DIOGOWEB</div>
         </div>
         <div id="portfolio">
             <div id="portfolio_titulo">ALGUNS TRABALHOS DA DIOGOWEB</div>
-            <img id="port_esquerda" src="img/portfolio_esquerda.png">
             <div id="portfolio_conteudo">
+                <img id="portfolio_conteudo_esquerda" src="img/portfolio_esquerda.png">
                 <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_perimetro.png') no-repeat center;"></div>
                 <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_ilhamar.png') no-repeat center;"></div>
                 <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_pp.png') no-repeat center;"></div>
+                <img id="portfolio_conteudo_esquerda" src="img/portfolio_direita.png">
             </div>
-            <img id="port_direita" src="img/portfolio_direita.png">
         </div>
         <div id="rodape">
             <img id="rodape_logo" src="img/rodape_logo.png">
@@ -74,6 +77,7 @@
                 <li id="rodape_itens_linkedin" style="background-image: url(img/rodape_linkedin.png);">https://linkedin.com/in/diogotakeuchi</li>
                 <li id="rodape_itens_youtube" style="line-height:12px;margin-top:8px;background-position: 100% 0px;background-image: url(img/rodape_youtube.png);">https://youtube.com/channel/<br><span style="font-size:8px;">UCTcQyk7-VkUDZXiUv2rXImQ</span></li>
             </ul>
+        </div>
         </div>
     </body>
 </html>
