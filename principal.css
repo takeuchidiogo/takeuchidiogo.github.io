@@ -72,7 +72,7 @@ body { margin: 0px 0px 0px 0px; }
     #destaque>#destaque_conteudo>.destaque_conteudo_titulo { font: bold 20px Verdana; color: white; line-height: 32px; }
     #destaque>#destaque_conteudo>.destaque_conteudo_texto { font: 16px Verdana; color: #7fd8ff; }
     #servicos_vantagens { height: 640px;}
-    #servicos_vantagens>#servicos_vantagens_divisao {display: inline; clear: both;}
+    #servicos_vantagens>#servicos_vantagens_divisao {display: inline; clear: both; overflow: hidden;}
     .servicos_vantagens_conteudo_item { float: initial; width: 49%; }
     .servicos_vantagens_conteudo_item:nth-child(1) {float: left; margin-left: 0px;}
     .servicos_vantagens_conteudo_item:nth-child(2) {float: right; margin-left: 0px;}
