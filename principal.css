@@ -86,8 +86,4 @@ body { margin: 0px 0px 0px 0px; }
     #servicos_vantagens>#servicos_vantagens_saibamais { margin-top: 510px;}
     #portfolio>#portfolio_conteudo { width: 720px; }
     #portfolio>#portfolio_conteudo>.portfolio_conteudo_item:nth-child(4) { display: none; }
-    /*
-    .servicos_vantagens_conteudo { width: 233px; float: left; margin-top: 34px; margin-left: 18px; }
-    .servicos_vantagens_conteudo:nth-child(-n+2){ margin-left: 0px; }
-    */
 }
