@@ -102,7 +102,7 @@ body { margin: 0px 0px 0px 0px; }
     #destaque>#destaque_conteudo { width: 445px; margin-top: 28px; }
     #destaque>#destaque_conteudo>.destaque_conteudo_titulo { font: bold 18px Verdana; color: white; line-height: 25px; }
     #destaque>#destaque_conteudo>.destaque_conteudo_texto { font: 14px Verdana; color: #7fd8ff; }
-    #destaque>#destaque_rodape { margin-top: 8px; }
+    #destaque>#destaque_rodape { margin-top: 4px; }
     #destaque>#destaque_rodape>#destaque_rodape_quebra { display: inline; }
     
     #servicos_vantagens { height: 710px;}
@@ -120,5 +120,4 @@ body { margin: 0px 0px 0px 0px; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_direita { margin-right: 0px; }
     
     #rodape { height: 222px; margin-top: -30px; background: url('img/rodape_linha.png') no-repeat center 72px; width: 97%; }
-    /*teste*/
 }
