@@ -80,12 +80,12 @@ body { margin: 0px 0px 0px 0px; }
     
     #servicos_vantagens { height: 640px;}
     #servicos_vantagens>#servicos_vantagens_divisao {display: inline; clear: both; overflow: hidden;}
-    .servicos_vantagens_conteudo_item { float: initial; width: 49%; }
-    .servicos_vantagens_conteudo_item:nth-child(1) {float: left; margin-left: 0px;}
-    .servicos_vantagens_conteudo_item:nth-child(2) {float: right; margin-left: 0px;}
-    .servicos_vantagens_conteudo_item:nth-child(3) {float: left; margin-left: 0px; margin-top: 21px;}
-    .servicos_vantagens_conteudo_item:nth-child(4) {float: right; margin-left: 0px; margin-top: 21px;}
-        .servicos_vantagens_conteudo_item_texto { padding: 0px 0px 0px 0px; margin-top: 5px; }
+        .servicos_vantagens_conteudo_item { float: initial; width: 49%; }
+            .servicos_vantagens_conteudo_item:nth-child(1) {float: left; margin-left: 0px;}
+            .servicos_vantagens_conteudo_item:nth-child(2) {float: right; margin-left: 0px;}
+            .servicos_vantagens_conteudo_item:nth-child(3) {float: left; margin-left: 0px; margin-top: 21px;}
+            .servicos_vantagens_conteudo_item:nth-child(4) {float: right; margin-left: 0px; margin-top: 21px;}
+            .servicos_vantagens_conteudo_item_texto { padding: 0px 0px 0px 0px; margin-top: 5px; }
     #servicos_vantagens>#servicos_vantagens_saibamais { margin-top: 510px;}
     
     #portfolio>#portfolio_conteudo { width: 720px; }
@@ -120,4 +120,28 @@ body { margin: 0px 0px 0px 0px; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_direita { margin-right: 0px; }
     
     #rodape { height: 222px; margin-top: -30px; background: url('img/rodape_linha.png') no-repeat center 72px; width: 97%; }
+}
+
+@media screen and (max-width: 599px) {
+    #global { width: 100%;}
+    #topo { height: 89px; }
+    #topo>#topo_logo { margin: 20px 0px 0px 21px; width: 199px; height: 55px; }
+    #topo>#topo_menu { display: none; }
+    #topo>#topo_menu2 { display: inline; float: right; margin: 34px 21px 0px 0px; }
+    #topo>#topo_direita { display: none; }
+    
+    #destaque { height: initial; }
+    #destaque>#destaque_titulo { display:none; font: bold 18px Verdana; margin-top: 16px; }
+    #destaque>#destaque_conteudo { width: 90%; margin-top: 15px; column-count: initial; 
+        -webkit-column-count: initial; /* Chrome, Safari, Opera */
+        -moz-column-count: initial; /* Firefox */
+        column-gap: initial;
+        -webkit-column-gap: initial; /* Chrome, Safari, Opera */
+        -moz-column-gap: initial; /* Firefox */
+        }
+        #destaque>#destaque_conteudo>.destaque_conteudo_quebra { display: none; }
+        #destaque>#destaque_conteudo>.destaque_conteudo_titulo { font: bold 20px Verdana; color: white; line-height: 22px; text-transform: uppercase; }
+        #destaque>#destaque_conteudo>.destaque_conteudo_texto { font: 16px Verdana; color: #7fd8ff; }
+    #destaque>#destaque_rodape { margin-top: 14px; margin-bottom: 14px; font: bold 16px Verdana; }
+    #destaque>#destaque_rodape>#destaque_rodape_quebra { display: inline; }
 }
