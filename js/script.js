@@ -14,4 +14,14 @@ getDimensoes = function() {
 
 $(function() { //Inicializando JQuery
 
+    $("#topo_menu2").click(function(){
+        if ($("#menu_mobile").is(':visible')) {
+            $("#fake_topo").css("height", "");
+            $("#menu_mobile").hide();
+        } else {
+            $("#fake_topo").css("height", "123px");
+            $("#menu_mobile").show();
+        }
+    });
+    
 });

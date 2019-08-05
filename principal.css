@@ -6,11 +6,16 @@ html { background: url("img/topo_fundo.png") repeat-x 0% 0%; margin: 0px 0px 0px
 body { margin: 0px 0px 0px 0px; }
 #global { margin: auto; width: 987px; }
 
+#fake_topo { display: none; width: 100%; height: 89px; position: relative; top: 0px; }
+
 #topo { margin: auto; width: 100%; height: 144px; }
     #topo>#topo_logo { margin: 34px 0px 0px 0px; float: left; }
     #topo>#topo_menu { margin: 97px 0px 0px 82px; font: 12px tahoma; color: #6c6c6c; float: left; }
-    #topo>#topo_menu2 { display: none; }
+    #topo>#topo_menu2 { display: none; cursor: pointer; }
     #topo>#topo_direita { margin: 52px 0px 0px 0px; float: right; }
+    
+#menu_mobile { display: none; width: 100%; min-height: 34px; background-color: #e9af00; position: relative; text-align: center; font: bold 12px Verdana; color: white; text-shadow: 2px 2px 2px rgba(0, 0, 0, 1);}
+#menu_mobile span { line-height: 34px; }
 
 #destaque { margin: auto; width: 100%; height: 377px; background: url("img/destaque.jpg") no-repeat 50% 50%;
     overflow: auto; /* para evitar colapso de margens */
@@ -96,9 +101,10 @@ body { margin: 0px 0px 0px 0px; }
 
 @media screen and (max-width: 767px) and (min-width: 540px) {
     #global { width: 100%;}
-    #topo>#topo_logo { margin: 28px 0px 0px 21px; }
+    #topo { height: 89px; }
+    #topo>#topo_logo { margin: 20px 0px 0px 21px; width: 199px; height: 55px; }
     #topo>#topo_menu { display: none; }
-    #topo>#topo_menu2 { display: inline; float: right; margin: 76px 21px 0px 0px; }
+    #topo>#topo_menu2 { display: inline; float: right; margin: 34px 21px 0px 0px; }
     #topo>#topo_direita { display: none; }
     
     #destaque>#destaque_conteudo { width: 465px; margin-top: 28px; }
@@ -132,11 +138,13 @@ body { margin: 0px 0px 0px 0px; }
 
 @media screen and (max-width: 539px) {
     #global { width: 100%;}
-    #topo { height: 89px; }
+    #fake_topo { display: block; }
+    #topo { height: 89px; position: fixed; top:0px; background: url("img/topo_fundo.png") repeat-x 0% 0%; margin: 0px 0px 0px 0px; background-color: white;}
     #topo>#topo_logo { margin: 20px 0px 0px 21px; width: 199px; height: 55px; }
     #topo>#topo_menu { display: none; }
     #topo>#topo_menu2 { display: inline; float: right; margin: 34px 21px 0px 0px; }
     #topo>#topo_direita { display: none; }
+    #menu_mobile { position: fixed; top: 89px; }
     
     #destaque { height: initial; }
     #destaque>#destaque_titulo { display:none; font: bold 18px Verdana; margin-top: 16px; }
