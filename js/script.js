@@ -24,4 +24,15 @@ $(function() { //Inicializando JQuery
         }
     });
     
+    swiperight = function() {
+        if (!$(".portfolio_conteudo_item:nth-last-child(2)").is(':visible')) {
+            $(".portfolio_conteudo_item:visible:eq(0)").hide();
+            //$(".portfolio_conteudo_item:visible").last().next().show();
+        }
+    };
+    
+    $("#portfolio_conteudo_direita").click(function() {
+        swiperight();
+    });
+    
 });
