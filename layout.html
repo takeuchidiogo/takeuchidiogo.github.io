@@ -5,44 +5,14 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="principal.css?v=1.5">
         <script type="text/javascript" src="js/jquery-3.4.1.js"></script>
-        <!--<script type="text/javascript" src="js/jquery.mobile-1.4.5.js"></script>-->
-        <script type="text/javascript" src="js/script.js?v=1.7"></script>
+        <script type="text/javascript" src="js/script.js?v=1.8"></script>
         <link rel="stylesheet" href="js/swiper-4.5.0/dist/css/swiper.min.css">
         <script type="text/javascript" src="js/swiper-4.5.0/dist/js/swiper.min.js"></script>
-        
-        
-  <!-- Demo styles -->
-  <style>
-    .swiper-container {
-      width: 100%;
-      height: 100%;
-    }
-    .swiper-slide {
-      text-align: center;
-      font-size: 18px;
-      background: #fff;
-      /* Center slide text vertically */
-      display: -webkit-box;
-      display: -ms-flexbox;
-      display: -webkit-flex;
-      display: flex;
-      -webkit-box-pack: center;
-      -ms-flex-pack: center;
-      -webkit-justify-content: center;
-      justify-content: center;
-      -webkit-box-align: center;
-      -ms-flex-align: center;
-      -webkit-align-items: center;
-      align-items: center;
-    }
-  </style>
-        
-        
     </head>
-    <body>
+    <body onresize="ajusteResolucao()">
         <div id="global">
         <div id="fake_topo"></div>
-        <div id="topo">
+        <div id="topo" style="z-index: 12;">
             <img id="topo_logo" src="img/topo_logo.png">
             <!-- DEBUG -->
             <div style="display:none;margin:auto;color:grey;font-size: 10px;float:left;max-width: 50px;">
@@ -55,7 +25,7 @@
             <div id="topo_menu2"><img id="topo_menu_icone" src="img/topo_menu_icone.png"></div>
             <img id="topo_direita" src="img/topo_direita.png">
         </div>
-        <div id="menu_mobile"><span>HOME&nbsp;&nbsp; | &nbsp;&nbsp;SERVIÇOS&nbsp;&nbsp; | &nbsp;&nbsp;SOBRE&nbsp;&nbsp; | &nbsp;&nbsp;PORTFÓLIO&nbsp;&nbsp; | &nbsp;&nbsp;CONTATO</span></div>
+        <div id="menu_mobile" style="z-index: 12;"><span>HOME&nbsp;&nbsp; | &nbsp;&nbsp;SERVIÇOS&nbsp;&nbsp; | &nbsp;&nbsp;SOBRE&nbsp;&nbsp; | &nbsp;&nbsp;PORTFÓLIO&nbsp;&nbsp; | &nbsp;&nbsp;CONTATO</span></div>
         <div id="destaque">
             <div id="destaque_titulo">TENHA SEU SITE NA DIOGOWEB</div>
             <div id="destaque_conteudo">
@@ -95,54 +65,25 @@
         <div id="portfolio">
             <div id="portfolio_titulo">ALGUNS TRABALHOS<span class="portfolio_titulo_texto"> DA DIOGOWEB</span></div>
             <div id="portfolio_conteudo">
-                <!--
-                <img id="portfolio_conteudo_esquerda" src="img/portfolio_esquerda.png">
-                <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_perimetro.png') no-repeat center;"></div>
-                <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_ilhamar.png') no-repeat center;"></div>
-                <div class="portfolio_conteudo_item" style="background: #bbbbbb url('img/portfolio_pp.png') no-repeat center;"></div>
-                <img id="portfolio_conteudo_direita" src="img/portfolio_direita.png">
-                -->
-                
-                
                 <!-- Swiper -->
                 <div class="swiper-container">
-                  <div class="swiper-wrapper">
-                    <div class="swiper-slide">Slide 1</div>
-                    <div class="swiper-slide">Slide 2</div>
-                    <div class="swiper-slide">Slide 3</div>
-                    <div class="swiper-slide">Slide 4</div>
-                    <div class="swiper-slide">Slide 5</div>
-                    <div class="swiper-slide">Slide 6</div>
-                    <div class="swiper-slide">Slide 7</div>
-                    <div class="swiper-slide">Slide 8</div>
-                    <div class="swiper-slide">Slide 9</div>
-                    <div class="swiper-slide">Slide 10</div>
+                  <div class="swiper-wrapper"> 
+                    <div class="swiper-slide"><img src="img/portfolio_perimetro.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_ilhamar.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_pp.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_perimetro.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_ilhamar.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_pp.png"></div>
                   </div>
                   <!-- Add Pagination -->
-                  <div class="swiper-pagination"></div>
+                  <center>
+                  <div class="swiper-pagination" style="background-color: rgba(255,255,255,0.8); width:50px;"></div>
+                  </center>
                   <!-- Add Arrows -->
-                  <div class="swiper-button-next"></div>
-                  <div class="swiper-button-prev"></div>
+                  <div class="swiper-button-next" style="margin-right:-5px;"></div>
+                  <div class="swiper-button-prev" style="margin-left:-5px;"></div>
                 </div>
-                
-                
-  <!-- Initialize Swiper -->
-  <script>
-    var swiper = new Swiper('.swiper-container', {
-      pagination: {
-        el: '.swiper-pagination',
-        type: 'fraction',
-      },
-      navigation: {
-        nextEl: '.swiper-button-next',
-        prevEl: '.swiper-button-prev',
-      },
-    });
-  </script>
-                
-                
-                
-            </div>
+              </div>
         </div>
         <div id="rodape">
             <img id="rodape_logo" src="img/rodape_logo.png">

@@ -1,6 +1,6 @@
 ﻿/* 
     Created on : 09/07/2019, 18:00:30
-    Author     : diogo (teste)
+    Author     : diogo
 */
 html { background: url("img/topo_fundo.png") repeat-x 0% 0%; margin: 0px 0px 0px 0px; }
 body { margin: 0px 0px 0px 0px; }
@@ -56,11 +56,33 @@ body { margin: 0px 0px 0px 0px; }
     overflow: auto; /* para evitar colapso de margens */
 }
     #portfolio>#portfolio_titulo { margin: auto; margin-top: 32px; font: bold 25px Verdana; color: #e9af00; text-align: center; text-shadow: 2px 4px 4px rgba(0, 0, 0, 1); }
-    #portfolio>#portfolio_conteudo {  margin: auto; margin-top: 34px; width: 100%; height: 233px; }
+    #portfolio>#portfolio_conteudo {  margin: auto; margin-top: 34px; width: 935px; height: 233px; }
         #portfolio>#portfolio_conteudo>.portfolio_conteudo_item { float: left; margin-left: 31px; width: 233px; height: 233px; background-color: #bbbbbb; }
         #portfolio>#portfolio_conteudo>.portfolio_conteudo_item:nth-child(-n+1) { margin-left: 0px; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_esquerda { margin-left: 26px; margin-top: 89px; float: left; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_direita { margin-right: 26px; margin-top: 89px; float: right; }
+        .swiper-container {
+          width: 100%;
+          height: 100%;
+        }
+        .swiper-slide {
+          text-align: center;
+          font-size: 18px;
+          background: #fff;
+          /* Center slide text vertically */
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: -webkit-flex;
+          display: flex;
+          -webkit-box-pack: center;
+          -ms-flex-pack: center;
+          -webkit-justify-content: center;
+          justify-content: center;
+          -webkit-box-align: center;
+          -ms-flex-align: center;
+          -webkit-align-items: center;
+          align-items: center;
+        }
     
 #rodape { margin: auto; width: 100%; height: 233px; background: url('img/rodape_linha.png') no-repeat center 72px, url('img/rodape_centro.png') no-repeat center 114px; text-align: center;
     overflow: auto; /* para evitar colapso de margens */
@@ -127,7 +149,7 @@ body { margin: 0px 0px 0px 0px; }
     .servicos_vantagens_conteudo_item:nth-child(4) {float: right; margin-left: 0px; margin-top: 21px;}
     #servicos_vantagens>#servicos_vantagens_saibamais { margin-top: 585px;}
     
-    #portfolio>#portfolio_conteudo { width: 402px; }
+    #portfolio>#portfolio_conteudo { width: 300px; }
     #portfolio>#portfolio_conteudo>.portfolio_conteudo_item:nth-child(3) { display: none; }
     #portfolio>#portfolio_conteudo>.portfolio_conteudo_item:nth-child(4) { display: none; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_esquerda { margin-left: 0px; }
@@ -181,6 +203,8 @@ body { margin: 0px 0px 0px 0px; }
     #portfolio>#portfolio_conteudo>.portfolio_conteudo_item:nth-child(4) { display: none; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_esquerda { margin-left: 0px; width: 25px; height: 55px; }
     #portfolio>#portfolio_conteudo>#portfolio_conteudo_direita { margin-right: 0px; width: 25px; height: 55px; }
+        .swiper-button-next { display: none; }
+        .swiper-button-prev { display: none; }
     
     #rodape { height: 222px; margin-top: -30px; background: url('img/rodape_linha.png') no-repeat center 72px; width: 95%; }
     .rodape_itens_texto { display: none; }
