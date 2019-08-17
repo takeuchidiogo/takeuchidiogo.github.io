@@ -3,13 +3,18 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="principal.css?v=1.5">
+        <link rel="stylesheet" href="principal.css?v=1.6">
         <script type="text/javascript" src="js/jquery-3.4.1.js"></script>
-        <script type="text/javascript" src="js/script.js?v=1.8"></script>
+        <script type="text/javascript" src="js/script.js?v=1.9"></script>
         <link rel="stylesheet" href="js/swiper-4.5.0/dist/css/swiper.min.css">
         <script type="text/javascript" src="js/swiper-4.5.0/dist/js/swiper.min.js"></script>
     </head>
     <body onresize="ajusteResolucao()">
+        <table id="fake_global"><tr><td valign="middle">
+            <div id="secoes">
+                &nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>
+            </div>
+        </td></tr></table>
         <div id="global">
         <div id="fake_topo"></div>
         <div id="topo" style="z-index: 12;">
@@ -21,11 +26,11 @@
                 <br><br><a onclick="getResolucao()">RES</a>
             </div>
             <!-- /DEBUG -->
-            <div id="topo_menu">HOME | SERVIÇOS | SOBRE | PORTFÓLIO | CONTATO</div>
+            <div id="topo_menu"><a ref="sec_servicos">SERVIÇOS E VANTAGENS</a> | <a ref="sec_portfolio">PORTFÓLIO</a> | <a ref="sec_contato">CONTATO</a></div>
             <div id="topo_menu2"><img id="topo_menu_icone" src="img/topo_menu_icone.png"></div>
             <img id="topo_direita" src="img/topo_direita.png">
         </div>
-        <div id="menu_mobile" style="z-index: 12;"><span>HOME&nbsp;&nbsp; | &nbsp;&nbsp;SERVIÇOS&nbsp;&nbsp; | &nbsp;&nbsp;SOBRE&nbsp;&nbsp; | &nbsp;&nbsp;PORTFÓLIO&nbsp;&nbsp; | &nbsp;&nbsp;CONTATO</span></div>
+        <div id="menu_mobile" style="z-index: 12;"><span><a ref="sec_servicos">&nbsp;&nbsp;SERVIÇOS E VANTAGENS&nbsp;&nbsp;</a> | <a ref="sec_portfolio">&nbsp;&nbsp;PORTFÓLIO&nbsp;&nbsp;</a> | <a ref="sec_contato">&nbsp;&nbsp;CONTATO&nbsp;&nbsp;</a></span></div>
         <div id="destaque">
             <div id="destaque_titulo">TENHA SEU SITE NA DIOGOWEB</div>
             <div id="destaque_conteudo">
@@ -70,10 +75,11 @@
                   <div class="swiper-wrapper"> 
                     <div class="swiper-slide"><img src="img/portfolio_perimetro.png"></div>
                     <div class="swiper-slide"><img src="img/portfolio_ilhamar.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_ppeladeiro.png"></div>
                     <div class="swiper-slide"><img src="img/portfolio_pp.png"></div>
-                    <div class="swiper-slide"><img src="img/portfolio_perimetro.png"></div>
-                    <div class="swiper-slide"><img src="img/portfolio_ilhamar.png"></div>
-                    <div class="swiper-slide"><img src="img/portfolio_pp.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_pdailha.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_narcisus.png"></div>
+                    <div class="swiper-slide"><img src="img/portfolio_proflow.png"></div>
                   </div>
                   <!-- Add Pagination -->
                   <center>

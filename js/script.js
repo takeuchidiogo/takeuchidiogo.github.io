@@ -49,5 +49,14 @@ $(function() { //Inicializando JQuery
           swiper.params.slidesPerView = 3;
       }
     };
+    
+    $("#topo_menu a").click(function(event) { clickMenu(event); });
+    $("#menu_mobile a").click(function(event) { clickMenu(event); });
+    
+    clickMenu = function(event) {
+        $("#fake_global").show();
+        $("body").css('overflow','hidden')
+        alert($(event.target).attr('ref'));
+    }
 
 });
