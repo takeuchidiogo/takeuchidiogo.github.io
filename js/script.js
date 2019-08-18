@@ -50,13 +50,18 @@ $(function() { //Inicializando JQuery
       }
     };
     
-    $("#topo_menu a").click(function(event) { clickMenu(event); });
-    $("#menu_mobile a").click(function(event) { clickMenu(event); });
+    $("#topo_menu a").click(function(event) { clickMenu(event); }); //evento de clique do menu superior
+    $("#menu_mobile a").click(function(event) { clickMenu(event); }); //evento de clique do menu mobile
     
+    //função que exibe a seção clicada
     clickMenu = function(event) {
-        $("#fake_global").show();
-        $("body").css('overflow','hidden')
-        alert($(event.target).attr('ref'));
+        $("#fake_global").show(); //exibe o fundo preto transparente, contendo a janela "secoes"
+        $("body").css('overflow','hidden'); //oculta o scroll da página principal
+        $('div[id*=sec_]').hide(); //oculta todas as seções
+        $("#"+$(event.target).attr('ref')).show(); //exibe apenas a seção clicada
     }
+    
+    //evento de fechamento da seção
+    $("#secoes #btn_fechar").click(function() { $("body").css('overflow','auto'); $("#fake_global").hide(); });
 
 });
