@@ -56,12 +56,16 @@ $(function() { //Inicializando JQuery
     //função que exibe a seção clicada
     clickMenu = function(event) {
         $("#fake_global").show(); //exibe o fundo preto transparente, contendo a janela "secoes"
-        $("body").css('overflow','hidden'); //oculta o scroll da página principal
-        $('div[id*=sec_]').hide(); //oculta todas as seções
+        $("html, body").css('overflow','hidden'); //oculta o scroll da página principal
+        $('div[class=secao]').hide(); //oculta todas as seções
         $("#"+$(event.target).attr('ref')).show(); //exibe apenas a seção clicada
     }
     
     //evento de fechamento da seção
-    $("#secoes #btn_fechar").click(function() { $("body").css('overflow','auto'); $("#fake_global").hide(); });
+    $("#secoes_box #btn_fechar").click(function() { $("html, body").css('overflow','auto'); $("#fake_global").hide(); });
+    
+    //caso específico para iPad (bug de scroll)
+    var uAgent = window.navigator.userAgent;
+    if (uAgent.indexOf('iPad') !== -1) { $("#secoes").css('height','500px'); }
 
 });
