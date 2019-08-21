@@ -50,21 +50,31 @@ $(function() { //Inicializando JQuery
       }
     };
     
-    $("#topo_menu a").click(function(event) { clickMenu(event); }); //evento de clique do menu superior
-    $("#menu_mobile a").click(function(event) { clickMenu(event); }); //evento de clique do menu mobile
+    $("#topo_menu a").click(function(event) { exibeSecao($(event.target).attr('ref')); }); //evento de clique do menu superior
+    $("#menu_mobile a").click(function(event) { exibeSecao($(event.target).attr('ref')); }); //evento de clique do menu mobile
     
     //função que exibe a seção clicada
-    clickMenu = function(event) {
+    exibeSecao = function(target) {
         $("#fake_global").show(); //exibe o fundo preto transparente, contendo a janela "secoes"
         $("html, body").css('overflow','hidden'); //oculta o scroll da página principal
         $('div[class=secao]').hide(); //oculta todas as seções
-        $("#"+$(event.target).attr('ref')).show(); //exibe apenas a seção clicada
+        $("#"+target).show(); //exibe apenas a seção clicada
     }
+    
+    $("#servicos_vantagens_saibamais").click(function() { exibeSecao("sec_servicos"); }); //evento de clique no botão "saiba mais" em "Serviços e Vantagens"
     
     //evento de fechamento da seção
     $("#secoes_box #btn_fechar").click(function() { $("html, body").css('overflow','auto'); $("#fake_global").hide(); });
     
-    //caso específico para iPad (bug de scroll)
+    //fecha seção ao "clicar fora"
+    $("#fake_global").click(function (event) {
+        if(event.target.id == "fake_global_td") {
+            $("html, body").css('overflow','auto');
+            $("#fake_global").hide();
+        }
+    });
+    
+    //caso específico para iPad (bug de scroll) em seção
     var uAgent = window.navigator.userAgent;
     if (uAgent.indexOf('iPad') !== -1) { $("#secoes").css('height','500px'); }
 
