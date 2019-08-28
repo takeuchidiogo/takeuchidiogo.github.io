@@ -5,6 +5,11 @@
 html { background: url("img/topo_fundo.png") repeat-x 0% 0%; margin: 0px 0px 0px 0px; z-index: 0; height: 100%;}
 body { margin: 0px 0px 0px 0px; height: 100%; }
 
+a:link { text-decoration: none; }
+a:visited { text-decoration: none; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+
 #fake_global { display: none; position: fixed; top: 0px; left: 0px; z-index: 100; height: 100%; width: 100%; background-color: rgba(0,0,0,0.7); }
     #fake_global tr td>#secoes_box { display: flex; flex-flow: column; margin: auto; width: 987px; height: 80vh; background-color: white; border-radius: 5px;}
         #fake_global tr td>#secoes_box>#cabecalho { height: 40px; width: auto; border-radius: 0px 5px 0px 5px; background: url("img/topo_fundo.png") repeat-x 0% 0%;}
@@ -18,6 +23,11 @@ body { margin: 0px 0px 0px 0px; height: 100%; }
                 #fake_global tr td>#secoes_box>#secoes>#sec_servicos .sec_destaque img { float: left; margin-right:15px; margin-top: 8px; }
             #sec_portfolio>#sec_portfolio_titulo { font: bold 25px Verdana; color: #006ba8; text-align: center; }
             #sec_contato>#sec_contato_titulo { font: bold 25px Verdana; color: #006ba8; text-align: center; }
+            #sec_contato>#sec_contato_rodape_itens { margin: auto; margin-top: 13px; width: 90%; list-style-type: none; font: 12px tahoma; color: #7c7c7c; line-height: 30px; padding: 0px; }
+                #sec_contato>#sec_contato_rodape_itens>li { text-align: left; padding-left: 25px; background-repeat: no-repeat; }
+                #sec_contato>#sec_contato_rodape_itens>li:nth-child(n+4) { line-height: 30px; vertical-align: middle; background-position: 0px 5px; }
+                .rodape_itens_texto2 { display: none; }
+            #sec_contato_rodape_itens a:link, #sec_contato_rodape_itens a:visited, #sec_contato_rodape_itens a:hover, #sec_contato_rodape_itens a:active { color: #7c7c7c; }
 
 #global { margin: auto; width: 987px; }
 
@@ -100,20 +110,22 @@ body { margin: 0px 0px 0px 0px; height: 100%; }
           -webkit-align-items: center;
           align-items: center;
         }
+        .swiper-slide div {position: fixed; margin-top: 96px; padding:5px; width: 250px; background-color: rgba(255,255,255,1); font: bold 12px tahoma; color: #003c5f; }
     
 #rodape { margin: auto; width: 100%; height: 233px; background: url('img/rodape_linha.png') no-repeat center 72px, url('img/rodape_centro.png') no-repeat center 114px; text-align: center;
     overflow: auto; /* para evitar colapso de margens */
 }
     #rodape>#rodape_logo { margin-top: 51px; }
-    #rodape>#rodape_itens { margin: auto; margin-top: 13px; width: 100%; list-style-type: none; font: 12px tahoma; color: #7c7c7c; line-height: 30px; padding: 0px;
+    #rodape #rodape_itens { margin: auto; margin-top: 13px; width: 100%; list-style-type: none; font: 12px tahoma; color: #7c7c7c; line-height: 30px; padding: 0px;
         column-count: 2;
         -webkit-column-count: 2; /* Chrome, Safari, Opera */
         -moz-column-count: 2; /* Firefox */
         }
-        #rodape>#rodape_itens>li:nth-child(-n+3) { text-align: left; padding-left: 25px; background-repeat: no-repeat; }
-        #rodape>#rodape_itens>li:nth-child(n+4) { text-align: right; padding-right: 30px; background-repeat: no-repeat; background-position: 100% 5px; }
+        #rodape #rodape_itens>li:nth-child(-n+3) { text-align: left; padding-left: 25px; background-repeat: no-repeat; }
+        #rodape #rodape_itens>li:nth-child(n+4) { text-align: right; padding-right: 30px; background-repeat: no-repeat; background-position: 100% 5px; }
         #rodape_itens_youtube { line-height: 12px; }
         .rodape_itens_texto2 { display: none; }
+    #rodape a:link, #rodape a:visited, #rodape a:hover, #rodape a:active { color: #7c7c7c; }
 
 @media screen and (max-width: 1023px) and (min-width: 768px) {
     #fake_global tr td>#secoes_box { width: 97%; }
@@ -232,4 +244,13 @@ body { margin: 0px 0px 0px 0px; height: 100%; }
     .rodape_itens_texto { display: none; }
     .rodape_itens_texto2 { display: inline; }
     #rodape_itens_youtube { line-height: 20px; }
+}
+
+@media screen and (max-height: 360px) {
+    #destaque { height: 320px; }
+    #destaque_titulo { display: none; }
+    #portfolio { height: 290px; }
+    #portfolio>#portfolio_titulo { margin-top: 10px; }
+    #portfolio>#portfolio_conteudo { margin-top: 10px; }
+    #portfolio>#portfolio_titulo { font-size: 15px; }
 }

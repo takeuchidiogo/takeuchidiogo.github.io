@@ -6,6 +6,8 @@ getDimensoes = function() { alert(window.innerWidth + " x " + window.innerHeight
 
 $(function() { //Inicializando JQuery
 
+    window.scrollTo(0,0);
+
     //Exibe/oculta o menu principal (superior), para resoluções pequenas
     $("#topo_menu2").click(function(){
         if ($("#menu_mobile").is(':visible')) {
@@ -55,21 +57,41 @@ $(function() { //Inicializando JQuery
     
     //função que exibe a seção clicada
     exibeSecao = function(target) {
-        $("#fake_global").show(); //exibe o fundo preto transparente, contendo a janela "secoes"
-        $("html, body").css('overflow','hidden'); //oculta o scroll da página principal
-        $('div[class=secao]').hide(); //oculta todas as seções
-        $("#"+target).show(); //exibe apenas a seção clicada
+        if (target == "sec_portfolio") {
+            if ($("#menu_mobile").is(":visible")) {
+                location.href = "#portfolio";
+                if ($("#topo").css('position') == "fixed") {
+                    var scrollTop = -115;
+                } else {
+                    var scrollTop = 5;
+                }
+                window.scrollBy({ 
+                  top: scrollTop, // could be negative value
+                  left: 0, 
+                  behavior: 'smooth' 
+                });
+            } else {
+                location.href = "#portfolio_titulo";
+            }
+            $("#portfolio").css( "opacity", 0 ) //prepara para o efeito fade
+            $("#portfolio").fadeTo("slow",1); //efeito fade
+        } else {
+            $('div[class=secao]').hide(); //oculta todas as seções
+            $("#fake_global").css( "opacity", 0 ) //prepara para o efeito fade
+            $("#fake_global").show(); //exibe o fundo preto transparente, contendo a janela "secoes"
+            $("#"+target).show(); //exibe apenas a seção clicada
+            $("#fake_global").fadeTo("slow",1); //efeito fade
+        }
     }
     
     $("#servicos_vantagens_saibamais").click(function() { exibeSecao("sec_servicos"); }); //evento de clique no botão "saiba mais" em "Serviços e Vantagens"
     
     //evento de fechamento da seção
-    $("#secoes_box #btn_fechar").click(function() { $("html, body").css('overflow','auto'); $("#fake_global").hide(); });
+    $("#secoes_box #btn_fechar").click(function() { $("#fake_global").hide(); });
     
     //fecha seção ao "clicar fora"
     $("#fake_global").click(function (event) {
         if(event.target.id == "fake_global_td") {
-            $("html, body").css('overflow','auto');
             $("#fake_global").hide();
         }
     });
