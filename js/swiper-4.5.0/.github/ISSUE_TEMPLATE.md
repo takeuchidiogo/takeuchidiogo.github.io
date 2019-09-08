@@ -1,6 +1,6 @@
 <!--
 
-Do you want to ask a question? Are you looking for support? The Swiper forum (http://idangero.us/swiper/forum/) and Stack Overflow (http://stackoverflow.com/questions/tagged/swiper) are the best places for getting support
+Do you want to ask a question? Are you looking for support? The Swiper forum (https://idangero.us/swiper/forum/) and Stack Overflow (https://stackoverflow.com/questions/tagged/swiper) are the best places for getting support
 
 -->
 
@@ -22,7 +22,7 @@ EXPLAIN WHAT IS TO BE EXPECTED, HERE.
 ### Actual Behavior
 EXPLAIN WHAT IS ACTUALLY HAPPENING, HERE.
 
-P.S. Remember, an issue is not the place to ask questions. You can use [Stack Overflow](http://stackoverflow.com/questions/tagged/swiper)
+P.S. Remember, an issue is not the place to ask questions. You can use [Stack Overflow](https://stackoverflow.com/questions/tagged/swiper)
 for that.
 
 Before you open an issue, please check if a similar issue already exists or has been closed before.

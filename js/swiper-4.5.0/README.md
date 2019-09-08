@@ -13,10 +13,10 @@ Swiper - is the free and most modern mobile touch slider with hardware accelerat
 Swiper is not compatible with all platforms, it is a modern touch slider which is focused only on modern apps/platforms to bring the best experience and simplicity.
 
 # Getting Started
-  * [Getting Started Guide](http://www.idangero.us/swiper/get-started/)
-  * [API](http://www.idangero.us/swiper/api/)
-  * [Demos](http://www.idangero.us/swiper/demos/)
-  * [Forum](http://www.idangero.us/swiper/forum/)
+  * [Getting Started Guide](https://www.idangero.us/swiper/get-started/)
+  * [API](https://www.idangero.us/swiper/api/)
+  * [Demos](https://www.idangero.us/swiper/demos/)
+  * [Forum](https://www.idangero.us/swiper/forum/)
 
 # Dist / Build
 

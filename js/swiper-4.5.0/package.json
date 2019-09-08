@@ -47,7 +47,7 @@
   "bugs": {
     "url": "https://github.com/nolimits4web/Swiper/issues"
   },
-  "homepage": "http://www.idangero.us/swiper/",
+  "homepage": "https://www.idangero.us/swiper/",
   "engines": {
     "node": ">= 4.7.0"
   },

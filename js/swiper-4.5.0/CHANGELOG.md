@@ -195,7 +195,7 @@
   * Minor fixes
 
 ## [Swiper 4.0.0](https://github.com/nolimits4web/swiper/compare/v3.4.2...v4.0.0) - Released on October 4, 2017 🎉
-  * New API (check [Documentation](http://idangero.us/swiper/api/))
+  * New API (check [Documentation](https://idangero.us/swiper/api/))
   * Virtual Slides - new module that keeps in DOM just required amount of slides
   * Source code has been fully rewritten in ES-next syntax
   * Dist package contains additional ES-next modules:

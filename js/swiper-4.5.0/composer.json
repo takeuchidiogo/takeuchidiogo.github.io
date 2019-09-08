@@ -32,9 +32,9 @@
 
 		"issues": "https://github.com/nolimits4web/swiper/issues",
 		"source": "https://github.com/nolimits4web/swiper.git",
-		"docs": "http://idangero.us/swiper/api/"
+		"docs": "https://idangero.us/swiper/api/"
 
 	},
-    "homepage": "http://www.idangero.us/swiper/",
+    "homepage": "https://www.idangero.us/swiper/",
     "description": "Most modern mobile touch slider and framework with hardware accelerated transitions"
 }
